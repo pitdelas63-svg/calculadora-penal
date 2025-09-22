@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanted Bahia - Calculadora Penal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Wanted Bahia - Calculadora Penal</h1>
+
+        <div class="inputs">
+            <input type="text" id="nome-acusado-input" placeholder="👨‍⚖️ Nome do Acusado">
+            <input type="text" id="passaporte-acusado-input" placeholder="🆔 Passaporte do Acusado">
+            <input type="text" id="fianca-input" placeholder="💰 Fiança Paga">
+            <input type="text" id="prisao-input" placeholder="⚖️ Prisão feita por">
+            <input type="text" id="policiais-input" placeholder="👮👮‍♀️ Policiais Envolvidos">
+            <input type="text" id="advogado-input" placeholder="⚖️ Advogado Envolvido">
+        </div>
+
+        <h2>📋 Seleção de Crimes</h2>
+        <div class="crimes-container" id="crimes-container">
+            <!-- Botões de crimes via script.js -->
+        </div>
+
+        <div class="buttons-container">
+            <button class="finalizar-btn" id="calcular-btn">🧾 Calcular Ficha</button>
+            <button class="finalizar-btn" id="copiar-btn">📋 Copiar Ficha</button>
+        </div>
+
+        <h2>📝 Ficha Criminal</h2>
+        <div class="ficha" id="ficha">
+            <p>🦹‍♂️ Nome do Acusado: <span id="nome-acusado"></span></p>
+            <p>🆔 Passaporte do Acusado: <span id="passaporte-acusado"></span></p>
+            <p>⏲️ Total da Pena: <span id="total-pena"></span></p>
+            <p>📉 Redução Aplicada: <span id="reducoes"></span></p>
+            <p>👨‍⚖️ Atenuantes Selecionados: <span id="atenuantes"></span></p>
+            <p>📅⚖️ Total da Pena Reduzida: <span id="pena-reduzida"></span></p>
+            <p>💵 Total de Multa: <span id="total-multa"></span></p>
+            <p>💵 Valor da Fiança Total: <span id="valor-fianca"></span></p>
+            <p>⚖️ Crimes Cometidos: <span id="crimes-cometidos"></span></p>
+            <p>💰 Fiança Paga: <span id="fianca-paga"></span></p>
+            <p>👮🔒 Prisão feita por: <span id="prisao-por"></span></p>
+            <p>👮👮‍♀️ Policiais Envolvidos: <span id="policiais"></span></p>
+            <p>⚖️ Advogado Envolvido: <span id="advogado"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
